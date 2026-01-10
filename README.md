@@ -30,7 +30,7 @@
 
 ## 🛠️ Skills & Tools
 
-<div align="center">
+
 
 ### Programming Languages
 [![My Skills](https://skillicons.dev/icons?i=java,c,cpp,php,dotnet,r&theme=light)](https://skillicons.dev)
@@ -64,7 +64,7 @@
 [![My Skills](https://skillicons.dev/icons?i=arduino,bootstrap,npm,powershell,raspberrypi,replit,netlify&theme=light)](https://skillicons.dev)
 <br>
 
-</div>
+
 
 ---
 ## 📊 GitHub Stats
