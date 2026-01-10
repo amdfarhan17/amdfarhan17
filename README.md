@@ -67,28 +67,19 @@
 </div>
 
 ---
-
-## 📊 GitHub Stats Overview
+## 📊 GitHub Stats
 
 <p align="center">
 
-<!-- Total Stats Card -->
-<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&hide_border=false&theme=dark&include_all_commits=true" alt="GitHub Stats" />
+<!-- Total Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&include_all_commits=true&theme=radical" alt="GitHub Stats" />
 
 <br>
 
 <!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=dark&hide_border=false" alt="Top Languages" />
-
-<br>
-
-<!-- Custom Grade Badge -->
-<img src="https://img.shields.io/badge/GitHub_Grade-A%2B%2B-brightgreen?style=for-the-badge" alt="GitHub Grade" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=radical" alt="Top Languages" />
 
 </p>
-
-
-
 
 
 ---
