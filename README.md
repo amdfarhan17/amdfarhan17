@@ -97,7 +97,6 @@
 
 </p>
 
----
 ## 🎮 Minecraft Zone
 
 <p align="center">
