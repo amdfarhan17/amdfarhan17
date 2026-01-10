@@ -78,20 +78,7 @@
 
 <br><br>
 
-<!-- GitHub Stats & Top Languages Side by Side -->
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&theme=highcontrast&hide_border=true&count_private=true" alt="GitHub Stats" width="350"/>
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=highcontrast&hide_border=true" alt="Top Languages" width="350"/>
-    </td>
-  </tr>
-</table>
-
 </p>
-
 
 
 ---
