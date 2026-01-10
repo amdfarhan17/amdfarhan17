@@ -10,7 +10,7 @@
     </td>
     <td width="70%">
       
-### Hi, I'm Mohammed Farhan 👨‍💻  
+### Hi, I'm Farhan 👨‍💻  
 🚀 **AI-Based Programming Solutions & Intelligent Problem Solving**
 
 - 💡 Driven by a passion for technology and innovation  
@@ -22,13 +22,13 @@
 
 🔹 *Building smart, future-ready solutions through code and creativity.*
 
-    </td>
+    
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Skills & Tools
 
 <div align="center">
 
@@ -68,20 +68,15 @@
 
 ---
 ## 📊 GitHub Stats
+<div align="center">
 
-<p align="center">
+<!-- GitHub Streak -->
+<img src="https://streak-stats.demolab.com?user=amdfarhan17&theme=highcontrast&hide_border=true&border_radius=5" alt="GitHub Streak" />
 
-<!-- Total Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&include_all_commits=true&theme=radical" alt="GitHub Stats" />
-
-<br>
-
-<!-- Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=radical" alt="Top Languages" />
-
-</p>
+<br><br>
 
 
+</div>
 ---
 
 ## 📬 Ping Me If You Dare 😎
