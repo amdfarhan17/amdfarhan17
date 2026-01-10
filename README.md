@@ -77,6 +77,7 @@
 
 
 </div>
+
 ---
 
 ## 📬 Ping Me If You Dare 😎
@@ -96,6 +97,10 @@
 </a>
 
 </p>
+
+<br><br>
+
+---
 
 ## 🎮 Minecraft Zone
 
