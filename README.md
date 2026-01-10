@@ -72,20 +72,21 @@
 
 <p align="center">
 
-<!-- Main Stats Card -->
-<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&hide_border=false&theme=dark&include_all_commits=true" alt="GitHub Stats" width="600"/>
+<!-- Total Stats Card -->
+<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&hide_border=false&theme=dark&include_all_commits=true" alt="GitHub Stats" />
 
 <br>
 
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=amdfarhan17&theme=dark&no-frame=true&row=1&column=5" alt="GitHub Trophies" width="600"/>
+<!-- Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=dark&hide_border=false" alt="Top Languages" />
 
 <br>
 
-<!-- Grade Badge -->
+<!-- Custom Grade Badge -->
 <img src="https://img.shields.io/badge/GitHub_Grade-A%2B%2B-brightgreen?style=for-the-badge" alt="GitHub Grade" />
 
 </p>
+
 
 
 
