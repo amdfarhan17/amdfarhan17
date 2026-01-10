@@ -70,7 +70,6 @@
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
 
 <p align="center">
 
@@ -101,15 +100,15 @@
 
 <p align="center" style="margin-top: 10px;">
 
-<a href="mailto:yourmail@gmail.com" style="margin: 0 25px;">
+<a href="mailto:farhanpvt2005@gmail.com" style="margin: 0 25px;">
   <img src="https://skillicons.dev/icons?i=gmail&theme=light" alt="Gmail" width="55" />
 </a>
 
-<a href="https://www.instagram.com/yourusername" style="margin: 0 25px;">
+<a href="https://www.instagram.com/a_md_farhan" style="margin: 0 25px;">
   <img src="https://skillicons.dev/icons?i=instagram&theme=light" alt="Instagram" width="55" />
 </a>
 
-<a href="https://www.linkedin.com/in/yourusername" style="margin: 0 25px;">
+<a href="https://www.linkedin.com/in/farhan-b1a792280/" style="margin: 0 25px;">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=light" alt="LinkedIn" width="55" />
 </a>
 
