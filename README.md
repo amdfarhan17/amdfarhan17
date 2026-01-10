@@ -71,17 +71,20 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=amdfarhan17&theme=highcontrast&hide_border=true&border_radius=5" alt="GitHub Streak" />
+
+<!-- GitHub Streak -->
+<img src="https://streak-stats.demolab.com?user=amdfarhan17&theme=highcontrast&hide_border=true&border_radius=5" alt="GitHub Streak" />
+
+<br><br>
+
+<!-- GitHub Stats & Top Languages -->
+<div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+  <img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&theme=highcontrast&hide_border=true&count_private=true" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=highcontrast&hide_border=true" alt="Top Languages" height="180"/>
 </div>
 
-<br>
-
-<div align="center">
-  <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-    <img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&theme=highcontrast&hide_border=true&count_private=true" alt="GitHub Stats" height="180"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=highcontrast&hide_border=true" alt="Top Languages" height="180"/>
-  </div>
 </div>
+
 
 ---
 
