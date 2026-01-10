@@ -68,23 +68,25 @@
 
 ---
 
-## 📊 GitHub Stats
-
+## 📊 GitHub Stats Overview
 
 <p align="center">
 
-<!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com?user=amdfarhan17&theme=highcontrast&hide_border=true&border_radius=5" alt="GitHub Streak" width="600"/>
+<!-- Main Stats Card -->
+<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&theme=dark&count_private=true&hide_border=false&include_all_commits=true" alt="GitHub Stats" width="600"/>
 
-<br><br>
-<!-- GitHub Rank / Grade -->
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amdfarhan17&layout=compact&theme=dark&hide_border=false" alt="Top Languages" width="600"/>
-<img src="https://github-readme-stats.vercel.app/api?username=amdfarhan17&show_icons=true&count_private=true&theme=dark&rank_icon=🔥" alt="GitHub Rank" width="200"/>
+<br>
+
+<!-- GitHub Trophies -->
+<img src="https://github-profile-trophy.vercel.app/?username=amdfarhan17&theme=dark&no-frame=true&margin-w=15&margin-h=15&row=1" alt="GitHub Trophies" width="600"/>
+
+<br>
+
+<!-- Custom Grade Badge -->
+<img src="https://img.shields.io/badge/GitHub_Grade-A%2B%2B-brightgreen?style=for-the-badge" alt="GitHub Grade" />
+
 </p>
 
-
-</p>
 
 
 ---
