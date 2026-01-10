@@ -98,6 +98,15 @@
 </p>
 
 ---
+## 🎮 Minecraft Zone
+
+<p align="center">
+  🟩 I also play <strong>Minecraft</strong> 🟫 <br><br>
+  🧱 Survival • Multiplayer • Building • Exploring <br><br>
+  🤝 <strong>Minecraft players — come join and play with me!</strong>
+</p>
+
+---
 
 ### 💬 Funny Tech Dialogs
 
