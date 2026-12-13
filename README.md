@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Hi%2C%20I'm%20Farhan%20%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=MCA%20Student%20%E2%80%A2%20Software%20%26%20AI%20%E2%80%A2%20Networking%20%E2%80%A2%20CCTV&descAlignY=58&descSize=20&animation=fadeIn" alt="Header banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20I%20am%20Farhan&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=MCA%20Student%20-%20Software%20and%20AI%20-%20Networking%20-%20CCTV&descAlignY=58&descSize=20" alt="Farhan - MCA Student, Software and AI, Networking, CCTV" width="100%" />
 
 <a href="https://github.com/amdfarhan17">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=MCA+Student+%7C+Aspiring+Software+%26+AI+Engineer;Full-Stack+Web+%2B+Generative+AI+%2B+Cloud;Networking+Professional+%7C+LAN%2FWAN+%26+Security;CCTV+Installation+%26+Surveillance+Systems" alt="Typing animation" />
