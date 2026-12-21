@@ -197,13 +197,7 @@ Alongside my studies, I work as a **Networking & CCTV Field Engineer**, so I und
 
 ---
 
-## 🌍 Languages I Speak
 
-![Urdu](https://img.shields.io/badge/Urdu-Fluent-22c55e?style=flat-square)
-![English](https://img.shields.io/badge/English-Fluent-22c55e?style=flat-square)
-![Tamil](https://img.shields.io/badge/Tamil-Conversational-eab308?style=flat-square)
-![Hindi](https://img.shields.io/badge/Hindi-Conversational-eab308?style=flat-square)
-![Kannada](https://img.shields.io/badge/Kannada-Basic-f97316?style=flat-square)
 
 ---
 
